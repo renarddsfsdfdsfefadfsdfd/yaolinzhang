@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yaolin Zhang - Academic Homepage</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: white;
+            padding: 1rem 0;
+            border-bottom: 1px solid #ddd;
+            z-index: 1000;
+        }
+        
+        .nav-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .nav-links {
+            display: none;
+        }
+        
+        .menu-btn {
+            background: none;
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+        }
+        
+        .mobile-menu {
+            display: none;
+            background: white;
+            border-top: 1px solid #ddd;
+        }
+        
+        .mobile-menu a {
+            display: block;
+            padding: 0.75rem 1rem;
+            text-decoration: none;
+            color: #333;
+            border-bottom: 1px solid #eee;
+        }
+        
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+        
+        section {
+            margin: 3rem 0;
+        }
+        
+        h1, h2, h3 {
+            margin-top: 0;
+        }
+        
+        h2 {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid #333;
+            padding-bottom: 0.5rem;
+        }
+        
+        .contact-links {
+            margin: 1rem 0;
+        }
+        
+        .contact-links a {
+            display: inline-block;
+            margin-right: 1rem;
+            text-decoration: none;
+            color: #0066cc;
+        }
+        
+        footer {
+            background: #f5f5f5;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+            border-top: 1px solid #ddd;
+        }
+        
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: #333;
+            color: white;
+            border: none;
+            width: 3rem;
+            height: 3rem;
+            cursor: pointer;
+            display: none;
+        }
+        
+        .project {
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .publication {
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .publication-tag {
+            border-left: 3px solid #003366;
+            padding-left: 10px;
+            margin-top: 5px;
+            font-size: 0.9em;
+            color: #003366;
+        }
+        
+        @media (min-width: 768px) {
+            .nav-links {
+                display: flex;
+                gap: 1.5rem;
+            }
+            
+            .menu-btn {
+                display: none;
+            }
+            
+            .contact-grid {
+                display: grid;
+                grid-template-columns: 1fr 2fr;
+                gap: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav>
+        <div class="nav-content">
+            <a href="#">Yaolin Zhang</a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#research">Research</a>
+                <a href="#education">Education</a>
+                <a href="#projects">Projects</a>
+                <a href="#publications">Publications</a>
+            </div>
+            <button class="menu-btn">☰</button>
+        </div>
+        <div class="mobile-menu">
+            <a href="#about">About</a>
+            <a href="#research">Research</a>
+            <a href="#education">Education</a>
+            <a href="#projects">Projects</a>
+            <a href="#publications">Publications</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- 头部 -->
+        <section style="margin-top: 4rem;">
+            <h1>Brian (Yaolin) Zhang</h1>
+            <p><strong>Environmental Science & Engineering</strong></p>
+            <p>Focus on Aquatic Risk Assessment, Machine Learning, and Environmental Multi-Process Research.</p>
+            <div class="contact-links">
+                <a href="mailto:zhangyaolin@stu2022.jnu.edu.cn">Email</a>
+                <a href="https://github.com/renarddsfsdfdsfefadfsdfd/Brianzhang-ARTI" target="_blank">GitHub</a>
+            </div>
+        </section>
+
+        <!-- 个人信息 -->
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="contact-grid">
+                <div>
+                    <h3>Contact Information</h3>
+                    <p><strong>Location:</strong> Guangzhou, Guangdong, China</p>
+                    <p><strong>Email:</strong> zhangyaolin@stu2022.jnu.edu.cn</p>
+                    <p><strong>Phone:</strong> +86 18588542003</p>
+                    <p><strong>GitHub:</strong> github.com/Brianzhang-ARTI</p>
+                </div>
+                <div>
+                    <h3>Personal Profile</h3>
+                    <p>Undergraduate student at Jinan University (211 Project) majoring in Environmental Science and Engineering. With rich research experience in aquatic ecological risk assessment, machine learning application in environmental research, and microbial community construction. Participated in multiple national and provincial projects, published several academic papers and obtained patents and software copyrights.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 研究兴趣 -->
+        <section id="research">
+            <h2>Research Interests</h2>
+            <div>
+                <h3>Aquatic Risk Assessment</h3>
+                <p>Marine ecological risk assessment, pollutant sensitivity analysis, toxicity threshold determination</p>
+                
+                <h3>Machine Learning</h3>
+                <p>Text mining, data extraction, predictive modeling, neural network applications in environmental research</p>
+                
+                <h3>Environmental Multi-Process</h3>
+                <p>Pollutant occurrence and behavior, microbial remediation, UV absorbers, environmental monitoring</p>
+            </div>
+        </section>
+
+        <!-- 教育背景 -->
+        <section id="education">
+            <h2>Education</h2>
+            <div>
+                <h3>Jinan University (211 Project)</h3>
+                <p><strong>Bachelor of Environmental Science and Engineering</strong></p>
+                <p>Sept 2022 – June 2026</p>
+            </div>
+        </section>
+
+        <!-- 项目经历 -->
+        <section id="projects">
+            <h2>Research Projects</h2>
+            
+            <div class="project">
+                <h3>Occurrence and Ecological Risks of p-Phenylenediamine Antioxidants</h3>
+                <p><em>Jinan University Provincial Project | 2025 | Principal Investigator</em></p>
+                <p><strong>Works:</strong> By combining the method of Optical Character Recognition (OCR) with neural networks, machine learning and text mining were carried out on 6,361 literatures in databases like WOS to compile pollutant concentrations.</p>
+                <p><strong>Advantage:</strong> The combined use of OCR and network recognition facilitates the overall literature mining work, and it has the advantages of high recognition degree (92.3%), complete output information (85.6%), and high fault tolerance rate (17 errors per 100 characters).</p>
+                <p><strong>Method:</strong> Python, Web of Science, Pubmed, OCR, Machine Learning</p>
+            </div>
+            
+            <div class="project">
+                <h3>Isolation and Construction of Functional Microbial Community</h3>
+                <p><em>Chinese Academy of Sciences National Project | 2024 | Principal Investigator</em></p>
+                <p><strong>Works:</strong> Carried out bacterial isolation, purification and identification work, constructed a bacterial strain resource bank, and analyzed the biological characteristics of target strains.</p>
+                <p><strong>Method:</strong> LB medium preparation, PCR, 16S rRNA sequencing, MEGA, Phylogenetic analysis</p>
+            </div>
+            
+            <div class="project">
+                <h3>Marine Ecological Risk Assessment of Organophosphate</h3>
+                <p><em>Jinan University Provincial Project | 2023 | Principal Investigator</em></p>
+                <p><strong>Works:</strong> Seven near-sea aquatic species in the Guangdong-Hong Kong-Macao Greater Bay Area were introduced for toxicity exposure, toxicity thresholds for native organisms were derived from acute toxicity data, and the pollutant sensitivity among populations was compared based on the risk threshold results.</p>
+                <p><strong>Advantage:</strong> Traditional methods for aquatic ecological risk assessment mostly rely on toxicity data of model organisms to draw species sensitivity distribution curves and derive aquatic ecological risk thresholds; here, the introduction of native organism data upgrades the accuracy of risk assessment.</p>
+                <p><strong>Method:</strong> Python, Origin, Prism</p>
+            </div>
+            
+            <div class="project">
+                <h3>"Big Hands Pull Small Hands" Quality-Oriented Education Platform</h3>
+                <p><em>Jinan University Provincial Project | 2024 | Principle Investigator (Agent)</em></p>
+                <p><strong>Works:</strong> Education based on Guangdong-Hong Kong-Macao Greater Bay Area structure & advanced media, conducted 3 rural surveys (Boluo, Heyuan, Jiangmen in Guangdong), each survey and activity lasted more than 7 days. Published documentary film shown on local government's website.</p>
+                <p><strong>Method:</strong> Tiktok, CCTV, Autocad, Tencent video</p>
+            </div>
+        </section>
+
+        <!-- 学术成果 -->
+        <section id="publications">
+            <h2>Academic Achievements</h2>
+            
+            <h3>Journal Publications</h3>
+            <div class="publication">
+                <p>Zhang, Y.*, & Li, M. (2025). A model-controller-presenter tri-layer control-theoretic orchestration framework for synergistic efficiency and interpretability in multimodal large language models. International Journal of Complexity in Applied Science and Technology. (IF=3.0)</p>
+                <div class="publication-tag">
+                    Google Scholar | IF: 3.0
+                </div>
+            </div>
+            <div class="publication">
+                <p>Zou, Y., Chen, J., Zhang, Y.*, & Wang, X. (2025). Optimization of reversible photochromic coatings based on methylene blue: Formulation screening, performance characterization, and mechanistic insights. Arabian Journal for Science and Engineering (minor revision, under review, IF=2.9).</p>
+                <div class="publication-tag">
+                    Science Citation Index | IF: 2.9
+                </div>
+            </div>
+            <div class="publication">
+                <p>Zhang, Y.*, & Li, M. (2025). Text mining and machine learning-based data extraction for environmental pollutants (PDPs and PPDEs): Machine learning-enabled global aqueous concentration compilation and potential biotic risk implications. Journal of Hazardous Materials Advances (major revision, under review, IF=7.7).</p>
+                <div class="publication-tag">
+                    Science Citation Index | IF: 7.7
+                </div>
+            </div>
+            <div class="publication">
+                <p>Zhang, Y., Huang, K. Y., Zhang, X., Gui, X., Li, H.*, & You, J. (2025). Marine ecological risk assessment of Tri(2-chloropropyl) Phosphate in the Guangdong-Hong Kong-Macao Greater Bay Area. Asian Journal of Ecotoxicology. (IF=2.5)</p>
+                <div class="publication-tag">
+                    Chinese Science Citation Databases | IF: 2.5
+                </div>
+            </div>
+            <div class="publication">
+                <p>Zou, Y., Zhang, Y., Yang, Y., & Wang, X.* (2025, May). Chinese herbal UV absorbers and stabilization of retinoic acid within 250-400nm area. Chemical World. (IF=1.2)</p>
+                <div class="publication-tag">
+                    Chinese Science Citation Databases | IF: 1.2
+                </div>
+            </div>
+            
+            <h3>Conference Papers</h3>
+            <div class="publication">
+                <p>Zhang, Y.*, & Li, M. (2025, September). A control-theoretic MCP framework for MLLMs' efficiency and interpretability. IEEE, International Conference on Computer Engineering and Intelligent Control (EI-compendex, Engineering Village).</p>
+                <div class="publication-tag">
+                    EI-compendex, Engineering Village
+                </div>
+            </div>
+            
+            <h3>Patents & Software Copyrights</h3>
+            <div class="publication">
+                <p><strong>National Design Patent:</strong> Zhang, Y., Lin, M., & Zou, Y. (2025, January). Atmospheric Environment Monitor. CN309049502S</p>
+                <div class="publication-tag">
+                    Chinese Patent Corp
+                </div>
+            </div>
+            <div class="publication">
+                <p><strong>National Software Copyright:</strong> Zhang, Y. (2025, October). Text Data Mining and Analysis System. 2025SR1998973</p>
+                <div class="publication-tag">
+                    Chinese Copyright Corp
+                </div>
+            </div>
+        </section>
+
+        <!-- 实习经历 -->
+        <section id="internship">
+            <h2>Internship Experience</h2>
+            
+            <div class="project">
+                <h3>Technical Engineer</h3>
+                <p><em>China Construction Fourth Engineering Division Corp. Ltd | Jul 2026</em></p>
+                <p><strong>Current Works:</strong> Sustainable Environment Management & Internet of Things: Engineering robot for civil engineering based on chip stm32f103c8t6 and esp32. Assessment of influence on environment and health.</p>
+                <p><strong>Method:</strong> Micro Python, Python, Ad, Autocad, Solid Works</p>
+            </div>
+            
+            <div class="project">
+                <h3>Intern Researcher</h3>
+                <p><em>Chinese Academy of Sciences | Jul 2025</em></p>
+                <p>The details and methods were mentioned in the Projects section. Confidential (about 700 data points).</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="footer-content">
+            <p><strong>Yaolin Zhang</strong></p>
+            <p>Environmental Science & Engineering Researcher</p>
+            <p>© 2025 Yaolin Zhang. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button class="back-to-top">↑</button>
+
+    <!-- JavaScript -->
+    <script>
+        // 移动端菜单切换
+        const menuBtn = document.querySelector('.menu-btn');
+        const mobileMenu = document.querySelector('.mobile-menu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.style.display = mobileMenu.style.display === 'block' ? 'none' : 'block';
+            menuBtn.textContent = mobileMenu.style.display === 'block' ? '✕' : '☰';
+        });
+
+        // 导航栏滚动效果
+        const navbar = document.querySelector('nav');
+        const backToTop = document.querySelector('.back-to-top');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                navbar.style.boxShadow = '0 2px 5px rgba(0,0,0,0.1)';
+                backToTop.style.display = 'block';
+            } else {
+                navbar.style.boxShadow = 'none';
+                backToTop.style.display = 'none';
+            }
+        });
+
+        // 返回顶部
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                // 关闭移动端菜单
+                if (mobileMenu.style.display === 'block') {
+                    mobileMenu.style.display = 'none';
+                    menuBtn.textContent = '☰';
+                }
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    const navbarHeight = navbar.offsetHeight;
+                    const targetPosition = targetElement.getBoundingClientRect().top + window.pageYOffset - navbarHeight;
+                    
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
